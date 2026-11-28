@@ -1,0 +1,16 @@
+{
+  "summary": {
+    "seed": 2000,
+    "pairs": 10,
+    "games": 20,
+    "agent_a": "value",
+    "agent_b": "heuristic",
+    "a_wins": 0,
+    "b_wins": 20,
+    "a_points": 0,
+    "b_points": 47,
+    "a_win_rate": 0.0,
+    "b_win_rate": 1.0,
+    "avg_turns": 84.6
+  }
+}

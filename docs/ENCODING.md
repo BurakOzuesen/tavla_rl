@@ -37,24 +37,25 @@ Feature layout (`FEATURE_DIM = 54`):
 
 Outputs a `tuple[float, ...]` (hashable, JSON-friendly). No PyTorch dependency.
 
-## Value perspective (for future TD)
+## Value perspective (TD(λ) — V0.4)
 
-Until TD is implemented, agents may use heuristics; the **intended** value contract is:
+Implemented in `tavla.training.td` with this contract:
 
 - `V(s)` estimates the expected outcome for the **side to move**, in `[-1, 1]`
 - `+1` = side to move wins; `-1` = side to move loses
-- Money multipliers (gammon/backgammon) may later scale the terminal target; V0.3
-  eval reports multipliers separately via `result()`
-- After a non-terminal move, the successor has the opponent to move, so
-  `V(s')` is from the opponent’s view. A side-to-move TD target typically uses
-  `-V(s')` when values are in `[-1, 1]` (or `1 - V` for `[0, 1]`). **Do not
-  implement TD until this sign convention is wired explicitly in training code.**
+- Decision state `s` (side to move) transitions to after-state `s'` via a chosen turn
+- **Non-terminal:** opponent is to move at `s'` → TD target for `V(s)` is **`-V(s')`**
+- **Terminal:** last decision player's target is **`+1` if they won, else `-1`**
+- Money multipliers (gammon/backgammon) are **not** folded into `V` yet; eval still
+  reports them via `result()`
+- Greedy policy scores after-states from the **mover** view: `+1` / `-1` /
+  `-V(s')` (`tavla.agents.value_agent`, `score_successor`)
 
-Terminal after-states: if the mover has just won, `state.winner == mover` and
-`player` does not flip; encode/evaluate as a win for that player (`+1` from their
-perspective).
+Self-play uses ε-greedy over unique successors and applies the successor state
+from `legal_successors` directly (no second `play_turn` validation in the train loop).
 
 ## Agents vs engine
 
-Encoding, heuristics, and policies live under `tavla.encoding`, `tavla.agents`,
-`tavla.eval`. They call `legal_successors` / `play_turn`; they never modify rules.
+Encoding, heuristics, value net, and TD updates live under `tavla.encoding`,
+`tavla.agents`, `tavla.eval`, `tavla.training`. They call engine APIs; they never
+modify rules.

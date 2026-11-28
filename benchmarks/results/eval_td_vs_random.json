@@ -1,0 +1,155 @@
+{
+  "summary": {
+    "seed": 1000,
+    "pairs": 10,
+    "games": 20,
+    "agent_a": "value",
+    "agent_b": "random",
+    "a_wins": 16,
+    "b_wins": 4,
+    "a_points": 30,
+    "b_points": 5,
+    "a_win_rate": 0.8,
+    "b_win_rate": 0.2,
+    "avg_turns": 110.5
+  },
+  "train_meta": {
+    "config": {
+      "games": 50,
+      "seed": 0,
+      "alpha": 0.01,
+      "lam": 0.7,
+      "epsilon": 0.1,
+      "hidden": [
+        64,
+        32
+      ],
+      "max_turns": 5000,
+      "device": "cpu"
+    },
+    "games": 50,
+    "first_player_win_rate": 0.42,
+    "history_tail": [
+      {
+        "game": 31.0,
+        "mean_abs_delta": 0.04088088255668589,
+        "multiplier": 1.0,
+        "winner": 1.0
+      },
+      {
+        "game": 32.0,
+        "mean_abs_delta": 0.0548836018754849,
+        "multiplier": 2.0,
+        "winner": 1.0
+      },
+      {
+        "game": 33.0,
+        "mean_abs_delta": 0.05231742446743686,
+        "multiplier": 3.0,
+        "winner": -1.0
+      },
+      {
+        "game": 34.0,
+        "mean_abs_delta": 0.042661650078919006,
+        "multiplier": 2.0,
+        "winner": -1.0
+      },
+      {
+        "game": 35.0,
+        "mean_abs_delta": 0.03699991377295207,
+        "multiplier": 1.0,
+        "winner": -1.0
+      },
+      {
+        "game": 36.0,
+        "mean_abs_delta": 0.03761235502580265,
+        "multiplier": 3.0,
+        "winner": 1.0
+      },
+      {
+        "game": 37.0,
+        "mean_abs_delta": 0.04742372603543213,
+        "multiplier": 1.0,
+        "winner": 1.0
+      },
+      {
+        "game": 38.0,
+        "mean_abs_delta": 0.05041198488371182,
+        "multiplier": 1.0,
+        "winner": 1.0
+      },
+      {
+        "game": 39.0,
+        "mean_abs_delta": 0.03988156303215468,
+        "multiplier": 3.0,
+        "winner": 1.0
+      },
+      {
+        "game": 40.0,
+        "mean_abs_delta": 0.04552342028490294,
+        "multiplier": 3.0,
+        "winner": 1.0
+      },
+      {
+        "game": 41.0,
+        "mean_abs_delta": 0.07935704623830404,
+        "multiplier": 3.0,
+        "winner": -1.0
+      },
+      {
+        "game": 42.0,
+        "mean_abs_delta": 0.042894552114999276,
+        "multiplier": 3.0,
+        "winner": 1.0
+      },
+      {
+        "game": 43.0,
+        "mean_abs_delta": 0.058740075414579436,
+        "multiplier": 1.0,
+        "winner": 1.0
+      },
+      {
+        "game": 44.0,
+        "mean_abs_delta": 0.04825623710490706,
+        "multiplier": 1.0,
+        "winner": -1.0
+      },
+      {
+        "game": 45.0,
+        "mean_abs_delta": 0.07099962692607094,
+        "multiplier": 2.0,
+        "winner": 1.0
+      },
+      {
+        "game": 46.0,
+        "mean_abs_delta": 0.09233152148398487,
+        "multiplier": 1.0,
+        "winner": -1.0
+      },
+      {
+        "game": 47.0,
+        "mean_abs_delta": 0.09238486786875089,
+        "multiplier": 2.0,
+        "winner": -1.0
+      },
+      {
+        "game": 48.0,
+        "mean_abs_delta": 0.06063267011082761,
+        "multiplier": 3.0,
+        "winner": -1.0
+      },
+      {
+        "game": 49.0,
+        "mean_abs_delta": 0.04215934506640152,
+        "multiplier": 1.0,
+        "winner": 1.0
+      },
+      {
+        "game": 50.0,
+        "mean_abs_delta": 0.0500745043513494,
+        "multiplier": 2.0,
+        "winner": -1.0
+      }
+    ]
+  }
+}
