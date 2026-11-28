@@ -1,0 +1,818 @@
+{
+  "summary": {
+    "seed": 42,
+    "pairs": 50,
+    "games": 100,
+    "agent_a": "random",
+    "agent_b": "random",
+    "a_wins": 49,
+    "b_wins": 51,
+    "a_points": 96,
+    "b_points": 98,
+    "a_win_rate": 0.49,
+    "b_win_rate": 0.51,
+    "avg_turns": 95.37
+  },
+  "games": [
+    {
+      "winner": 1,
+      "multiplier": 3,
+      "turns": 123,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 90,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 3,
+      "turns": 84,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 3,
+      "turns": 150,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 116,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 50,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 122,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 2,
+      "turns": 74,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 74,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 80,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 2,
+      "turns": 58,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 112,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 2,
+      "turns": 107,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 3,
+      "turns": 66,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 2,
+      "turns": 75,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 3,
+      "turns": 102,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 142,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 3,
+      "turns": 126,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 74,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 105,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 2,
+      "turns": 69,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 111,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 84,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 99,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 83,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 57,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 3,
+      "turns": 63,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 81,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 95,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 3,
+      "turns": 46,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 177,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 70,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 2,
+      "turns": 98,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 3,
+      "turns": 54,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 79,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 3,
+      "turns": 86,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 3,
+      "turns": 66,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 3,
+      "turns": 219,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 81,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 182,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 70,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 54,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 81,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 3,
+      "turns": 122,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 3,
+      "turns": 96,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 80,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 3,
+      "turns": 61,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 137,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 50,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 107,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 111,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 115,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 3,
+      "turns": 83,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 2,
+      "turns": 150,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 3,
+      "turns": 48,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 3,
+      "turns": 106,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 3,
+      "turns": 54,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 3,
+      "turns": 46,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 3,
+      "turns": 80,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 69,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 2,
+      "turns": 91,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 3,
+      "turns": 89,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 2,
+      "turns": 180,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 50,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 159,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 120,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 144,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 71,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 56,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 44,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 101,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 51,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 3,
+      "turns": 77,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 3,
+      "turns": 113,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 2,
+      "turns": 89,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 3,
+      "turns": 133,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 50,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 202,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 97,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 2,
+      "turns": 99,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 3,
+      "turns": 59,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 3,
+      "turns": 158,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 146,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 2,
+      "turns": 99,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 76,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 2,
+      "turns": 47,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 153,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 87,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 99,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 91,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 3,
+      "turns": 140,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 2,
+      "turns": 170,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 3,
+      "turns": 80,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 2,
+      "turns": 73,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 63,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 95,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 3,
+      "turns": 137,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 1,
+      "turns": 72,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": 1,
+      "multiplier": 2,
+      "turns": 54,
+      "first_player": -1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    },
+    {
+      "winner": -1,
+      "multiplier": 1,
+      "turns": 72,
+      "first_player": 1,
+      "agent_plus": "random",
+      "agent_minus": "random"
+    }
+  ]
+}

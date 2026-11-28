@@ -1,0 +1,48 @@
+{
+  "label": "optimized_v0.2",
+  "config": {
+    "label": "optimized_v0.2",
+    "seed": 42,
+    "warmup_games": 3,
+    "measure_games": 30,
+    "position_sample_games": 15,
+    "max_turns": 3000
+  },
+  "environment": {
+    "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "machine": "AMD64"
+  },
+  "generation_via_legal_turns": {
+    "positions": 1706.0,
+    "legal_turn_generation_seconds": 2.743258099999366,
+    "unique_counting_seconds": 2.04979800000001,
+    "avg_legal_move_sequences": 94.84056271981243,
+    "avg_unique_successor_positions": 19.7831184056272,
+    "duplicate_successor_ratio": 0.791406568684409,
+    "turns_per_second": 621.8882576161515
+  },
+  "generation_via_legal_successors": {
+    "positions": 1706.0,
+    "legal_successor_generation_seconds": 2.4526563999988866,
+    "avg_unique_successor_positions": 19.7831184056272,
+    "successor_turns_per_second": 695.5723598302536
+  },
+  "play_via_legal_turns": {
+    "games": 30.0,
+    "completed_games": 30.0,
+    "game_play_seconds": 5.638214799999332,
+    "games_per_second": 5.320833111928185,
+    "avg_turns_per_completed_game": 85.26666666666667
+  },
+  "play_via_legal_successors": {
+    "games": 30.0,
+    "completed_games": 30.0,
+    "game_play_seconds": 6.256518000000142,
+    "games_per_second": 4.794999391034969,
+    "avg_turns_per_completed_game": 91.33333333333333
+  },
+  "total_execution_seconds": 23.344999999999345,
+  "sample_position_count": 1706
+}

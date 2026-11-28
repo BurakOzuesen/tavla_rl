@@ -1,0 +1,10 @@
+---
+description: Backgammon RL project engineering rules
+alwaysApply: true
+---
+- Preserve immutable engine state and deterministic seeded experiments.
+- Do not modify game rules without regression tests. Test both player directions, mandatory bar entry, hitting, maximum dice, larger die, doubles, bearing off and terminal states.
+- Separate engine, agents, training and evaluation. Never put model inference inside the game rules.
+- Prefer small tested changes; report test commands and actual outcomes. Do not invent benchmark numbers.
+- Use standard checker-play rules initially; no cube or match scoring until explicitly implemented.
+- Use player-relative state encoding and document value perspective before implementing TD targets.
